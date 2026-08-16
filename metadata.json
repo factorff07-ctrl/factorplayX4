@@ -1,0 +1,6 @@
+{
+  "name": "FactorPlayX",
+  "description": "Production-quality Android Media Player",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
